@@ -1,8 +1,4 @@
 /* Ajustements propres à La Rôtisserie de St-Cannat (copiés après le gabarit). */
-/* Le nom est long : sur téléphone il passe sur deux lignes dans la barre du haut. */
-@media (max-width: 959px) {
-  .topbar .brand-name { font-size: 17px; line-height: 1.02; white-space: normal; max-width: 8.6em; }
-}
 /* Ouverture : « La Rôtisserie » puis « de St-Cannat », jamais coupé après « St- » */
 .v-hero-cadre .hero h1.hero-name { font-size: clamp(44px, 12vw, 92px); max-width: 6.4em; }
 /* Pied de page : le nom passe à la ligne au lieu de déborder sur téléphone. */
